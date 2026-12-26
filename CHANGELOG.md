@@ -6,6 +6,18 @@ All notable changes to `phil/spreadsheet` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.1-alpha - 2026-12-26
+
+### Changed
+
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Security
+
+- The formula guard also keeps as text a cell that starts with a line feed or with a full-width `＝`, `＋`, `－` or `＠`,
+  which some spreadsheets read as the ASCII signs: they went into a CSV file without an apostrophe (OWASP, CSV
+  injection).
+
 ## 0.3.0-alpha - 2026-12-18
 
 Three new read limits, with defaults, refuse files the readers used to read, and the
